@@ -1,0 +1,27 @@
+package product__management;
+
+
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import org.eclipse.jdt.internal.compiler.ast.ArrayAllocationExpression;
+
+@WebServlet(name="productServlte", urlPatterns = {"/product"})
+public class ProductServlet extends HttpServlet{
+	Product product= new Product();
+	List<Product> listProduct=new ArrayList<Product>();
+	@Override
+	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+			listProduct.add(product);
+		
+			req.getRequestDispatcher("product.jsp").forward(req, resp);
+	}
+
+}

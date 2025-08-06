@@ -1,0 +1,7 @@
+package product__management;
+
+public class Product {
+	private String tenSanPham;
+	private int soLuong;
+	private double giaBan;
+}
